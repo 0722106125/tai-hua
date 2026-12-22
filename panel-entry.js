@@ -27,7 +27,7 @@
       return;
     }
     reset();
-    window.location.assign("https://panel.taihua.dpdns.org/t7-room");
+    window.location.assign("https://panel.taihua.dpdns.org:8443/t7-room");
   });
   if (close) {
     close.style.zIndex = "1";
